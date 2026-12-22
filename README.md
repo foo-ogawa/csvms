@@ -1,3 +1,7 @@
+> **保守を終了しました。** 入力の扱いに安全でない点があるため、使用しないでください。
+>
+> **This project is no longer maintained.** It handles input in an unsafe way. Please do not use it.
+
 # CSVMS
 
 [![npm version](https://img.shields.io/npm/v/csvms.svg)](https://www.npmjs.com/package/csvms)
